@@ -7,7 +7,7 @@ authors:
 repository-code: "https://github.com/scope-ml/rubin-dp2"
 references:
   - type: article
-    title: "The Rubin Source Classification Project: I. Period Estimation and Recognition of Variable Stars in Data Preview 2"
+    title: "The Rubin Source Classification Project: IV. Period Estimation and Recognition of Variable Stars in Data Preview 2"
     authors:
       - family-names: Agrawal
         given-names: Atal
