@@ -81,5 +81,5 @@ Light curves folded at their period and shown over two cycles, in AB magnitudes 
 
 ## Citation
 
-If you use the labels or periods, please cite Atal Agrawal et al., "The Rubin Source Classification Project: I. Period
+If you use the labels or periods, please cite Atal Agrawal et al., "The Rubin Source Classification Project: IV. Period
 Estimation and Recognition of Variable Stars in Data Preview 2", in preparation.
